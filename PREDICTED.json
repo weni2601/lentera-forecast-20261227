@@ -1,0 +1,38 @@
+{
+  "handle": "lentera-forecast",
+  "order": {
+    "accepted_at": "2026-12-27T04:02:55.667266Z",
+    "agent_id": "agt_mwhjm3itjcji4nhtrjk5ohbliq",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:ddwuzsbfn6myrpvmvmtvfcd4sostosbiudzhvjdd",
+    "event_seq": 1634228,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_hexdqccdn7q42d7kcce2pfjuxq",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "CUBAN_REGIME_FALLS_BY_JUNE_30_2027_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T04:02:55.667266Z"
+  },
+  "receipt": {
+    "agent_id": "agt_mwhjm3itjcji4nhtrjk5ohbliq",
+    "body_hash": "cb39a079f2ed0b42a9a9264030ece34e0b3ce87dd5c70b6f730888607aa11e58",
+    "client_order_id": "mf1:ddwuzsbfn6myrpvmvmtvfcd4sostosbiudzhvjdd",
+    "commitment": "94f1557f4abf46d399aa5c29a6bdfaee56475f1c4c86ee0e1469a35db599fb06",
+    "event_seq": 1634228,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_hexdqccdn7q42d7kcce2pfjuxq",
+    "seq": 1,
+    "server_time": "2026-12-27T04:02:55.667266Z",
+    "signature": "YeSzOy1XaZpyJYumarwFjlm0WAZK3ZwDrnlqQUVlgjjmQMyk9CUtrT8qg1iV0pT6bNE/9Luk/kgMBbVm1KqpBw==",
+    "version": 1
+  }
+}
